@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страничка</title>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="card-header">
+            <h1 id="username">Имя</h1>
+            <button id="themeBtn" type="button" title="Переключить тему">Тёмная тема</button>
+        </div>
+
+        <img id="avatar" class="avatar" src="/avatar1.png" alt="Фото профиля" loading="lazy" width="120" height="120">
+        <button id="changeAvatarBtn" type="button" title="Сменить фото профиля">Сменить фото</button>
+
+        <p id="bio">Я учусь. Просто учусь.</p>
+        <button id="toggleBioBtn" type="button" title="Скрыть или показать биографию">Спрятать биографию</button>
+
+        <div class="name-field">
+            <label for="nameInput">Ваше имя:</label>
+            <input id="nameInput" type="text" placeholder="Введите имя" value="Имя">
+            <span id="nameError" class="error hidden">Имя не может быть пустым</span>
+        </div>
+
+        <p>Лайки: <span id="likes">0</span></p>
+        <button id="likeBtn" type="button" title="Добавить лайк">Поставить лайк</button>
+        <button id="resetBtn" type="button" title="Сбросить лайки и имя">Сбросить</button>
+
+        <button id="toggleHobbiesBtn" type="button" title="Скрыть или показать хобби">Показать хобби</button>
+        <div id="hobbiesBlock" class="hidden">
+            <p>Любимые хобби:</p>
+            <ul>
+                <li>Учёба дома</li>
+                <li>Учёба в институте</li>
+                <li>Просмотр мультфильмов</li>
+            </ul>
+        </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
